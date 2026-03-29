@@ -1,0 +1,14 @@
+{
+  "name": "stock_analysis",
+  "version": "1.0.0",
+  "description": "multi agent system with news , fundamental , technical analysis",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Pinal",
+  "license": "ISC"
+}
